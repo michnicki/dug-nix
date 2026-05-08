@@ -18,7 +18,7 @@
       {
         packages.dug = pkgs.buildDotnetModule rec {
           pname = "dug";
-          version = "0.0.1";
+          version = "0.0.9";
 
           src = dug-src;
 
